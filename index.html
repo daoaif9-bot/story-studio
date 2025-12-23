@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StoryCraft Studio ✨ by Dominion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>StoryCraft Studio ✨</h1>
+    <p>Write your world. Share your sparkle.</p>
+    <nav class="tab-nav">
+      <button data-tab="story">📝 Story Builder</button>
+      <button data-tab="character">🎨 Character Creator</button>
+      <button data-tab="zine">📚 Zine Maker</button>
+      <button data-tab="writing">✍️ Writing Space</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Story Builder -->
+    <section id="story" class="tab-content active">
+      <h2>📝 Story Builder</h2>
+
+      <label for="storyPrompt">Start your magical tale:</label>
+      <textarea id="storyPrompt" placeholder="Once upon a time..."></textarea>
+
+      <label for="storyIdeas">Your Ideas:</label>
+      <input type="text" id="storyIdeas" placeholder="Type your ideas here...">
+      <button id="startStoryBtn">Start Story</button>
+
+      <button id="continueStoryBtn">Continue Story</button>
+      <div id="storyOutput"></div>
+    </section>
+
+    <!-- Character Creator -->
+    <section id="character" class="tab-content">
+      <h2>🎨 Character Creator</h2>
+      <p>Design your hero using a kid-friendly tool:</p>
+      <a href="https://openart.ai/generator/kid" target="_blank" class="external-button">
+        Create a Kid Character
+      </a>
+    </section>
+
+    <!-- Zine Maker -->
+    <section id="zine" class="tab-content">
+      <h2>📚 Zine Maker</h2>
+      <p>Make a fun printable zine:</p>
+      <a href="https://zinesforever.com/" target="_blank" class="external-button">
+        Make a Zine
+      </a>
+    </section>
+
+    <!-- Writing Space -->
+    <section id="writing" class="tab-content">
+      <h2>✍️ Writing Space</h2>
+      <p>Write your story and add illustrations like a real book:</p>
+
+      <textarea id="writingArea" placeholder="Write anything you want... your story, notes, ideas, or dreams."></textarea>
+
+      <div class="writing-actions">
+        <button id="clearWriting">Clear</button>
+        <button id="saveWriting">Save</button>
+      </div>
+
+      <p id="saveMessage" class="hidden">Saved! ✨</p>
+
+      <h3>🖼 Add Illustration</h3>
+      <input type="file" id="imageUpload" accept="image/*">
+      <button id="addImageBtn">Add Illustration</button>
+
+      <div id="illustrationGallery"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 StoryCraft Studio by Dominion</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
